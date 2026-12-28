@@ -1,6 +1,6 @@
 # The Conversational Shopping Assistant That Doesn't Lie
 
-**Live demo:** https://shopping-assistant-rag.vercel.app/
+**Live:** https://shopping-assistant-rag.vercel.app/
 
 **Team:** Tech Titans (TEAM-001450)
 
