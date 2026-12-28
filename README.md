@@ -1,5 +1,7 @@
 # The Conversational Shopping Assistant That Doesn't Lie
 
+**Live demo:** https://shopping-assistant-rag.vercel.app/
+
 **Team:** Tech Titans (TEAM-001450)
 
 **Problem ID:** R3 (Retail)
