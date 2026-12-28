@@ -16,6 +16,9 @@ dependencies = [
     "pandas>=2.2",
 ]
 
+[tool.vercel]
+entrypoint = "index:app"
+
 [dependency-groups]
 dev = [
     "pytest>=8.3",

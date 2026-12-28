@@ -1,7 +1,10 @@
 # secrets
 .env
 # pack data and downloaded models (see README for where to put them)
-FULL_CODE/data/
+FULL_CODE/data/*
+# the two files the deployed app needs
+!FULL_CODE/data/catalogue.jsonl
+!FULL_CODE/data/policy.md
 models/
 FULL_CODE/models/
 # environments and caches
